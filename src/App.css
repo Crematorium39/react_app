@@ -1,0 +1,111 @@
+  /* Général */
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8f5f0;
+    color: #333;
+  }
+
+  /* Navbar */
+  nav {
+    background: #8b0000;
+    padding: 15px 30px;
+    display: flex;
+    gap: 20px;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    color: #ffd700;
+  }
+
+  /* Titre */
+  h1 {
+    text-align: center;
+    color: #8b0000;
+    margin: 30px 0;
+  }
+
+  /* Liste des cartes */
+  .recettes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 20px;
+  }
+
+  /* Carte recette */
+  .card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+  }
+
+  .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+  }
+
+  .card h3 {
+    padding: 10px;
+    color: #8b0000;
+  }
+
+  .card a {
+    display: block;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+    background: #8b0000;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+  }
+
+  .card a:hover {
+    background: #a30000;
+  }
+
+  /* Formulaire */
+  form {
+    max-width: 700px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+
+  button {
+    background: #8b0000;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #a30000;
+  }
